@@ -1,5 +1,9 @@
 
-/* .cont{
+.cont{
     min-height: calc(100vh - 50px - 30px);
-} */
+}
 
+body{
+    display: flex;
+    flex-direction: column;
+}
