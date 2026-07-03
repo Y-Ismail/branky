@@ -12,4 +12,3 @@ async function fetchMovies(){
 }
 
 fetchMovies()
-console.log("This is is Ismails branch")
